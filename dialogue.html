@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CFG Dialogue Generator</title>
+    <link rel="stylesheet" href="dialogue_style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Dialogue Generator</h1>
+            <p class="subtitle">Generate realistic conversations using Context Free Diagram (CFG)</p>
+        </header>
+
+        <div class="main-content">
+            <!-- Left Panel: Dialogue Type Selection -->
+            <div class="left-panel">
+                <h2>Choose Dialogue Type</h2>
+                <div class="dialogue-type-buttons">
+                    <button class="dialogue-btn active" data-type="friends">Friends Chat</button>
+                    <button class="dialogue-btn" data-type="family">Family Talk</button>
+                    <button class="dialogue-btn" data-type="story">Kids Story</button>
+                    <button class="dialogue-btn" data-type="business">Business</button>
+                </div>
+
+                <div class="dialogue-info">
+                    <h3 id="dialogue-title">Friends Chat</h3>
+                    <p id="dialogue-description">A casual conversation between friends discussing everyday topics.</p>
+                </div>
+
+                <div class="control-group">
+                    <label for="num-exchanges">Number of Exchanges:</label>
+                    <div class="input-with-slider">
+                        <input type="range" id="exchanges-slider" min="1" max="15" value="5">
+                        <input type="number" id="num-exchanges" value="5" min="1" max="15">
+                    </div>
+                </div>
+
+                <button id="generate-btn" class="generate-btn">Generate Dialogue</button>
+            </div>
+
+            <!-- Right Panel: Dialogue Output -->
+            <div class="right-panel">
+                <h2>Generated Dialogue</h2>
+                <div class="dialogue-output" id="dialogue-output">
+                    <p class="placeholder">Click "Generate Dialogue" to create a conversation...</p>
+                </div>
+                <button id="copy-btn" class="copy-btn" style="display: none;">Copy Dialogue</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>Each generation creates a unique dialogue with the use context-free grammar rules!</p>
+        </footer>
+    </div>
+
+    <script src="dialogue_script.js"></script>
+</body>
+</html>
